@@ -78,7 +78,7 @@ A 4th Year Computer Science Student at The University of British Columbia
 
 <p>
   <b style="color:#1f6feb;font-size:18px;">sebcsiz</b><br>
-  - 🕓 Last Commit: <span style="color:#6a737d;">`f4fb940`</span> <span style="font-weight:normal;">Auto-update README</span><br>
+  - 🕓 Last Commit: <span style="color:#6a737d;">`792d845`</span> <span style="font-weight:normal;">Auto-update README</span><br>
   - 🧮 Languages: N/A<br>
   - <span style="color:green;">➕ Lines Added: 0</span> <span style="color:red;">➖ Lines Deleted: 0</span>
 </p>
@@ -91,13 +91,13 @@ A 4th Year Computer Science Student at The University of British Columbia
 </p>
 
 <p>
-  <b style="color:#1f6feb;font-size:18px;">COSC-421</b><br>
-  - 🕓 Last Commit: <span style="color:#6a737d;">`a03dea9`</span> <span style="font-weight:normal;">Code for questions A-D, some of E & F</span><br>
-  - 🧮 Languages: R 100.0%<br>
+  <b style="color:#1f6feb;font-size:18px;">canvas-ai-training</b><br>
+  - 🕓 Last Commit: <span style="color:#6a737d;">`24f902c`</span> <span style="font-weight:normal;">Push changes</span><br>
+  - 🧮 Languages: Python 95.5%, Shell 4.5%<br>
   - <span style="color:green;">➕ Lines Added: 0</span> <span style="color:red;">➖ Lines Deleted: 0</span>
 </p>
 
-<p>🕓 Last updated on November 02, 2026</p>
+<p>🕓 Last updated on November 09, 2026</p>
 
 
 ## 🎵 What I'm listening to
