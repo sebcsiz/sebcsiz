@@ -77,8 +77,15 @@ A 4th Year Computer Science Student at The University of British Columbia
 ## 🧠 Latest Projects
 
 <p>
+  <b style="color:#1f6feb;font-size:18px;">COSC341-Project</b><br>
+  - 🕓 Last Commit: <span style="color:#6a737d;">`52117c2`</span> <span style="font-weight:normal;">Merge pull request #40 from sebcsiz/Janine-WinerySearch</span> -  adjusting toast message in search activity<br>
+  - 🧮 Languages: Java 100.0%<br>
+  - <span style="color:green;">➕ Lines Added: 0</span> <span style="color:red;">➖ Lines Deleted: 0</span>
+</p>
+
+<p>
   <b style="color:#1f6feb;font-size:18px;">sebcsiz</b><br>
-  - 🕓 Last Commit: <span style="color:#6a737d;">`a55ed44`</span> <span style="font-weight:normal;">Auto-update README</span><br>
+  - 🕓 Last Commit: <span style="color:#6a737d;">`973a156`</span> <span style="font-weight:normal;">Auto-update README</span><br>
   - 🧮 Languages: N/A<br>
   - <span style="color:green;">➕ Lines Added: 0</span> <span style="color:red;">➖ Lines Deleted: 0</span>
 </p>
@@ -90,14 +97,7 @@ A 4th Year Computer Science Student at The University of British Columbia
   - <span style="color:green;">➕ Lines Added: 0</span> <span style="color:red;">➖ Lines Deleted: 0</span>
 </p>
 
-<p>
-  <b style="color:#1f6feb;font-size:18px;">canvas-ai-training</b><br>
-  - 🕓 Last Commit: <span style="color:#6a737d;">`24f902c`</span> <span style="font-weight:normal;">Push changes</span><br>
-  - 🧮 Languages: Python 95.5%, Shell 4.5%<br>
-  - <span style="color:green;">➕ Lines Added: 0</span> <span style="color:red;">➖ Lines Deleted: 0</span>
-</p>
-
-<p>🕓 Last updated on December 07, 2026</p>
+<p>🕓 Last updated on December 14, 2026</p>
 
 
 ## 🎵 What I'm listening to
